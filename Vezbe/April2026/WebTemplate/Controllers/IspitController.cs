@@ -106,13 +106,14 @@ public class IspitController : ControllerBase
             return BadRequest(e.Message);
         }
     }
-    [HttpGet("VratiSvePolozeneIspite")]
-    public async Task<ActionResult> VratiSvePolozeneIspite(){
+    [HttpGet("VratiSvePolozeneIspite/{rokId}/{ispitId}")]
+    public async Task<ActionResult> VratiSvePolozeneIspite(int rokId,int ispitId){
         try{
             var PolIspiti=await Context.PolozenIspit
             .Include(c=>c.Student)
             .Include(c=>c.Ispit)
             .Include(c=>c.IspitniRok)
+            .Where(c=>c.IspitniRok.Id==rokId&&c.Ispit.Id==ispitId)
             .ToListAsync();
             return Ok(PolIspiti);
         }
