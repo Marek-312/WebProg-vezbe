@@ -1,0 +1,51 @@
+table, th,td
+{
+    border: 1px solid black;
+    border-collapse: collapse;
+}
+
+.div_ribice{
+    width: 250px;
+
+}
+
+label {
+    width: 100px;
+}
+
+input, select{
+    width: calc(100%-100px);
+}
+
+.box_unos{
+    border: 1px solid black;
+    display: flex;
+    margin: 5px;
+    flex-direction: row;
+}
+
+body{
+    display: flex;
+    flex-grow: 1;
+}
+
+.div_zajedno{
+    display: flex;
+}
+
+.div_prikaz, .div_unos
+{
+    flex-grow: 1;
+}
+
+.div_rezervoari{
+    width: 100%;
+}
+
+.div_rezervoar{
+    border: 1px solid black;
+}
+
+h2,h3,h4{
+    text-align: center;
+}

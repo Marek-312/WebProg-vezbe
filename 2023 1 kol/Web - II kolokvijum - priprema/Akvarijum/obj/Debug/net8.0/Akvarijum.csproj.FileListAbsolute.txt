@@ -1,0 +1,207 @@
+C:\Users\abb\Downloads\Archive\Akvarijum\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\abb\Downloads\Archive\Akvarijum\bin\Debug\net8.0\appsettings.json
+C:\Users\abb\Downloads\Archive\Akvarijum\bin\Debug\net8.0\Akvarijum.staticwebassets.endpoints.json
+C:\Users\abb\Downloads\Archive\Akvarijum\bin\Debug\net8.0\Akvarijum.exe
+C:\Users\abb\Downloads\Archive\Akvarijum\bin\Debug\net8.0\Akvarijum.deps.json
+C:\Users\abb\Downloads\Archive\Akvarijum\bin\Debug\net8.0\Akvarijum.runtimeconfig.json
+C:\Users\abb\Downloads\Archive\Akvarijum\bin\Debug\net8.0\Akvarijum.dll
+C:\Users\abb\Downloads\Archive\Akvarijum\bin\Debug\net8.0\Akvarijum.pdb
+C:\Users\abb\Downloads\Archive\Akvarijum\bin\Debug\net8.0\Humanizer.dll
+C:\Users\abb\Downloads\Archive\Akvarijum\bin\Debug\net8.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\abb\Downloads\Archive\Akvarijum\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\abb\Downloads\Archive\Akvarijum\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+C:\Users\abb\Downloads\Archive\Akvarijum\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\abb\Downloads\Archive\Akvarijum\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\abb\Downloads\Archive\Akvarijum\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\abb\Downloads\Archive\Akvarijum\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\abb\Downloads\Archive\Akvarijum\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\abb\Downloads\Archive\Akvarijum\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\abb\Downloads\Archive\Akvarijum\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.InMemory.dll
+C:\Users\abb\Downloads\Archive\Akvarijum\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\abb\Downloads\Archive\Akvarijum\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\abb\Downloads\Archive\Akvarijum\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\abb\Downloads\Archive\Akvarijum\bin\Debug\net8.0\Mono.TextTemplating.dll
+C:\Users\abb\Downloads\Archive\Akvarijum\bin\Debug\net8.0\System.CodeDom.dll
+C:\Users\abb\Downloads\Archive\Akvarijum\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+C:\Users\abb\Downloads\Archive\Akvarijum\bin\Debug\net8.0\System.Composition.Convention.dll
+C:\Users\abb\Downloads\Archive\Akvarijum\bin\Debug\net8.0\System.Composition.Hosting.dll
+C:\Users\abb\Downloads\Archive\Akvarijum\bin\Debug\net8.0\System.Composition.Runtime.dll
+C:\Users\abb\Downloads\Archive\Akvarijum\bin\Debug\net8.0\System.Composition.TypedParts.dll
+C:\Users\abb\Downloads\Archive\Akvarijum\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\abb\Downloads\Archive\Akvarijum\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\abb\Downloads\Archive\Akvarijum\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\abb\Downloads\Archive\Akvarijum\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\abb\Downloads\Archive\Akvarijum\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\abb\Downloads\Archive\Akvarijum\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\abb\Downloads\Archive\Akvarijum\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\abb\Downloads\Archive\Akvarijum\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\abb\Downloads\Archive\Akvarijum\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\abb\Downloads\Archive\Akvarijum\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\abb\Downloads\Archive\Akvarijum\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\abb\Downloads\Archive\Akvarijum\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\abb\Downloads\Archive\Akvarijum\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\abb\Downloads\Archive\Akvarijum\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\abb\Downloads\Archive\Akvarijum\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\abb\Downloads\Archive\Akvarijum\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\abb\Downloads\Archive\Akvarijum\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\abb\Downloads\Archive\Akvarijum\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\abb\Downloads\Archive\Akvarijum\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\abb\Downloads\Archive\Akvarijum\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\abb\Downloads\Archive\Akvarijum\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\abb\Downloads\Archive\Akvarijum\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\abb\Downloads\Archive\Akvarijum\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\abb\Downloads\Archive\Akvarijum\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\abb\Downloads\Archive\Akvarijum\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\abb\Downloads\Archive\Akvarijum\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\abb\Downloads\Archive\Akvarijum\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\abb\Downloads\Archive\Akvarijum\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\abb\Downloads\Archive\Akvarijum\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\abb\Downloads\Archive\Akvarijum\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\abb\Downloads\Archive\Akvarijum\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\abb\Downloads\Archive\Akvarijum\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\abb\Downloads\Archive\Akvarijum\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\abb\Downloads\Archive\Akvarijum\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\abb\Downloads\Archive\Akvarijum\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\abb\Downloads\Archive\Akvarijum\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\abb\Downloads\Archive\Akvarijum\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\abb\Downloads\Archive\Akvarijum\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\abb\Downloads\Archive\Akvarijum\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\abb\Downloads\Archive\Akvarijum\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\abb\Downloads\Archive\Akvarijum\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\abb\Downloads\Archive\Akvarijum\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\abb\Downloads\Archive\Akvarijum\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\abb\Downloads\Archive\Akvarijum\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\abb\Downloads\Archive\Akvarijum\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\abb\Downloads\Archive\Akvarijum\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\abb\Downloads\Archive\Akvarijum\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\abb\Downloads\Archive\Akvarijum\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\abb\Downloads\Archive\Akvarijum\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\abb\Downloads\Archive\Akvarijum\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\abb\Downloads\Archive\Akvarijum\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\abb\Downloads\Archive\Akvarijum\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\abb\Downloads\Archive\Akvarijum\obj\Debug\net8.0\Akvarijum.csproj.AssemblyReference.cache
+C:\Users\abb\Downloads\Archive\Akvarijum\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\abb\Downloads\Archive\Akvarijum\obj\Debug\net8.0\Akvarijum.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\abb\Downloads\Archive\Akvarijum\obj\Debug\net8.0\Akvarijum.AssemblyInfoInputs.cache
+C:\Users\abb\Downloads\Archive\Akvarijum\obj\Debug\net8.0\Akvarijum.AssemblyInfo.cs
+C:\Users\abb\Downloads\Archive\Akvarijum\obj\Debug\net8.0\Akvarijum.csproj.CoreCompileInputs.cache
+C:\Users\abb\Downloads\Archive\Akvarijum\obj\Debug\net8.0\Akvarijum.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\abb\Downloads\Archive\Akvarijum\obj\Debug\net8.0\Akvarijum.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\abb\Downloads\Archive\Akvarijum\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\abb\Downloads\Archive\Akvarijum\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\abb\Downloads\Archive\Akvarijum\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\abb\Downloads\Archive\Akvarijum\obj\Debug\net8.0\scopedcss\bundle\Akvarijum.styles.css
+C:\Users\abb\Downloads\Archive\Akvarijum\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\abb\Downloads\Archive\Akvarijum\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\abb\Downloads\Archive\Akvarijum\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\abb\Downloads\Archive\Akvarijum\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\abb\Downloads\Archive\Akvarijum\obj\Debug\net8.0\Akvarijum.csproj.Up2Date
+C:\Users\abb\Downloads\Archive\Akvarijum\obj\Debug\net8.0\Akvarijum.dll
+C:\Users\abb\Downloads\Archive\Akvarijum\obj\Debug\net8.0\refint\Akvarijum.dll
+C:\Users\abb\Downloads\Archive\Akvarijum\obj\Debug\net8.0\Akvarijum.pdb
+C:\Users\abb\Downloads\Archive\Akvarijum\obj\Debug\net8.0\Akvarijum.genruntimeconfig.cache
+C:\Users\abb\Downloads\Archive\Akvarijum\obj\Debug\net8.0\ref\Akvarijum.dll
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\bin\Debug\net8.0\appsettings.Development.json
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\bin\Debug\net8.0\appsettings.json
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\bin\Debug\net8.0\Akvarijum.exe
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\bin\Debug\net8.0\Akvarijum.deps.json
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\bin\Debug\net8.0\Akvarijum.runtimeconfig.json
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\bin\Debug\net8.0\Akvarijum.dll
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\bin\Debug\net8.0\Akvarijum.pdb
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\bin\Debug\net8.0\Humanizer.dll
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\bin\Debug\net8.0\Microsoft.AspNetCore.OpenApi.dll
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.InMemory.dll
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\bin\Debug\net8.0\Mono.TextTemplating.dll
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\bin\Debug\net8.0\System.CodeDom.dll
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\bin\Debug\net8.0\System.Composition.Convention.dll
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\bin\Debug\net8.0\System.Composition.Hosting.dll
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\bin\Debug\net8.0\System.Composition.Runtime.dll
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\bin\Debug\net8.0\System.Composition.TypedParts.dll
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\obj\Debug\net8.0\Akvarijum.csproj.AssemblyReference.cache
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\obj\Debug\net8.0\Akvarijum.GeneratedMSBuildEditorConfig.editorconfig
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\obj\Debug\net8.0\Akvarijum.AssemblyInfoInputs.cache
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\obj\Debug\net8.0\Akvarijum.AssemblyInfo.cs
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\obj\Debug\net8.0\Akvarijum.csproj.CoreCompileInputs.cache
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\obj\Debug\net8.0\Akvarijum.MvcApplicationPartsAssemblyInfo.cs
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\obj\Debug\net8.0\Akvarijum.MvcApplicationPartsAssemblyInfo.cache
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\obj\Debug\net8.0\staticwebassets.build.json
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\obj\Debug\net8.0\staticwebassets.development.json
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\obj\Debug\net8.0\staticwebassets\msbuild.Akvarijum.Microsoft.AspNetCore.StaticWebAssets.props
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\obj\Debug\net8.0\staticwebassets\msbuild.build.Akvarijum.props
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.Akvarijum.props
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.Akvarijum.props
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\obj\Debug\net8.0\staticwebassets.pack.json
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\obj\Debug\net8.0\scopedcss\bundle\Akvarijum.styles.css
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\obj\Debug\net8.0\Akvarijum.csproj.Up2Date
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\obj\Debug\net8.0\Akvarijum.dll
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\obj\Debug\net8.0\refint\Akvarijum.dll
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\obj\Debug\net8.0\Akvarijum.pdb
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\obj\Debug\net8.0\Akvarijum.genruntimeconfig.cache
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\obj\Debug\net8.0\ref\Akvarijum.dll
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\Mare Skola\WebProgramiranje\2023 1 kol\Web - II kolokvijum - priprema\Akvarijum\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll

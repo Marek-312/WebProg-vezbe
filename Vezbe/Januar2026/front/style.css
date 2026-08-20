@@ -1,0 +1,62 @@
+.CelaProdavnica_div{
+    width: 60%;
+    border:2px solid black;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    height:250px;
+    display: flex;
+    flex-direction: column;
+}
+.naslov_div,.akcija_div{
+    text-align: center;
+    border: 2px solid black;   
+}
+.Prod_Naslov{
+    font-size: x-large;  
+}
+.kupovina_div{
+    display: flex;
+    flex-direction: row;
+    height: 100%;
+}
+.kupovina_levo{
+    
+    gap:5px;
+    display: flex;
+    flex-direction: row;
+    border:2px solid black;
+    width: 200px;    
+}
+.input_and_label{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    margin: auto;
+}
+.input_field{
+    display: flex;
+    flex-direction: row;
+    margin: 5px;
+}
+.input_field_input{
+    margin-right: 0;
+    margin-left: auto;
+    width: 125px;
+}
+.kupovina_desno{
+    display: flex;
+    flex-direction: row;
+   
+    gap :5px;
+}
+.artikl{
+    text-align: center;
+    display: flex;
+    flex-direction:column;
+    justify-content: center;
+    gap :5px;
+    margin:5px;
+    width: 200px;
+}
