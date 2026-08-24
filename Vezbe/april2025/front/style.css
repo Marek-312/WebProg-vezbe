@@ -1,0 +1,73 @@
+.GlavniDiv {
+    display: flex;
+    flex-direction: column;
+
+}
+
+.Fabrika {
+
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 0.5%;
+    margin-bottom: 0.5%;
+    height: 400px;
+    display: flex;
+    flex-direction: row;
+    gap: 20px
+}
+
+.meni {
+
+    left: auto;
+    height: 400px;
+}
+
+.inputILabeli {
+
+    display: flex;
+    flex-direction: row;
+}
+
+.labels {
+    display: flex;
+    flex-direction: column;
+}
+
+.inputs {
+    display: flex;
+    flex-direction: column;
+}
+
+.dugme {
+    width: 102%;
+}
+
+.silosDiv {
+    height: 400px;
+    display: flex;
+    gap: 20px
+}
+
+.SilosAndName {
+    display: flex;
+    flex-direction: column;
+}
+
+.CeoSilos {
+
+    width: 100px;
+    height: 100%;
+    border: 2px solid black;
+    display: flex;
+    flex-direction: column;
+
+}
+
+.polaSilos {
+
+    width: 100px;
+    bottom: 0;
+    margin-top: auto;
+    background-color: black;
+
+}

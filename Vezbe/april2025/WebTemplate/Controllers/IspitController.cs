@@ -84,9 +84,44 @@ public class IspitController : ControllerBase
             var fab = await Context.SilosiUFabrikama
             .Where(c => c.FabrikaId == fabrikaId)
             .Include(c => c.Silosi)
-            .Select(c => c.Silosi)
+            .Select(c => new { c.Silosi, c.PopunjenostUTonama })
             .ToListAsync();
             return Ok(fab);
+        }
+        catch (Exception e)
+        {
+            return BadRequest(e.Message);
+        }
+    }
+    [HttpPost("SipiUSilos/{kolicina}/{silosId}/{fabrikaId}")]
+    public async Task<ActionResult> SipiUSilos(int kolicina, int silosId, int fabrikaId)
+    {
+        try
+        {
+            var trazeniSilos = await Context.SilosiUFabrikama
+                .Include(c => c.Silosi)
+                .Where(c => c.SilosId == silosId)
+                .Where(c => c.FabrikaId == fabrikaId)
+                .FirstOrDefaultAsync();
+
+            if (trazeniSilos == null)
+            {
+                return NotFound();
+            }
+
+            double dodatiProcenat = (double)kolicina / trazeniSilos.Silosi.kapacitet * 100;
+            double noviProcenat = trazeniSilos.PopunjenostUTonama + dodatiProcenat;
+
+            if ((int)Math.Round(noviProcenat) > 100)
+            {
+                return BadRequest("Silos nema dovoljno kapaciteta za tu kolicinu.");
+            }
+
+            trazeniSilos.PopunjenostUTonama = (int)Math.Round(noviProcenat);
+
+            await Context.SaveChangesAsync();
+
+            return Ok(trazeniSilos);
         }
         catch (Exception e)
         {
